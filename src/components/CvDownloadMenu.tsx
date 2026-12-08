@@ -14,17 +14,17 @@ const CV_OPTIONS: CvOption[] = [
   {
     title: "React / TypeScript CV",
     description: "Frontend development, React, Next.js and TypeScript.",
-    file: "Vlad_Pocris_CV_A_Frontend_Final_v3.pdf",
+    file: "Vlad_Pocris_CV_Frontend.pdf",
   },
   {
-    title: "Shopify / E-commerce CV",
-    description: "Shopify Liquid, e-commerce and headless storefront development.",
-    file: "Vlad_Pocris_CV_B_Shopify_Final_v3.pdf",
+    title: "General CV",
+    description: "General professional background and experience.",
+    file: "Vlad_Pocris_CV_General.pdf",
   },
   {
-    title: "Complete Software Developer CV",
-    description: "Full professional background, technical experience, projects and qualifications.",
-    file: "Vlad_Pocris_Software_Developer_CV.pdf",
+    title: "Technical Support CV",
+    description: "Technical support, troubleshooting and customer service experience.",
+    file: "Vlad_Pocris_CV_TechnicalSupport.pdf",
   },
 ];
 

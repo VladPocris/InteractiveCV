@@ -10,32 +10,47 @@ const ExperienceSection = () => {
   const experiences = [
     {
       title: "Frontend Developer (Independent Contractor)",
-      company: "DOT (High Quality Digital SRL) · Shopify Partner agency",
+      company: "DOT (High Quality Digital SRL)",
       period: "Sep 2026 – Present",
       location: "Remote",
       type: "Contract",
-      description: "Project-based independent contractor agreement with a Shopify Partner agency, delivering frontend work for its clients' headless Next.js storefronts and Shopify Liquid themes.",
+      description: "Delivering React, Next.js and TypeScript features for a Shopify Partner agency across five live client storefronts.",
       achievements: [
-        "Delivered frontend work for five of the agency's client stores, all now live – two headless Next.js storefronts (VGR, Parflab) and three Shopify Liquid themes (Ella Cosmetic, Florentino Delure, MonManor).",
-        "Shipped 46 merged pull requests through review by the agency lead – 33 of them on VGR in three weeks – and wrote 190+ Vitest unit tests across the two headless codebases.",
-        "Worked directly with the VGR client day to day, clarifying requirements, walking through changes and turning feedback rounds into shipped features."
+        "Shipped 46 reviewed pull requests across five live storefronts, including 33 on VGR within three weeks.",
+        "Authored 190+ Vitest tests across two production codebases and automated 2,300+ Shopify product-image uploads.",
+        "Built accessible storefront interfaces, reusable filtering logic and GraphQL integrations, including price-filter fixes and media optimisation."
       ],
-      technologies: ["React 19", "Next.js", "TypeScript", "Tailwind CSS", "Shopify Storefront & Admin APIs", "Liquid", "Vitest"],
+      technologies: ["React 19", "Next.js", "TypeScript", "GraphQL", "Shopify APIs", "Tailwind CSS", "Vitest", "Node.js"],
       icon: "⚛️"
     },
     {
-      title: "Webflow Developer & Content Creator",
-      company: "ItSpot Tallaght Computer Repairs · Tallaght, IE",
+      title: "Frontend Developer",
+      company: "Compire",
+      period: "Feb 2025 – Jun 2026",
+      location: "Remote",
+      type: "Full-time",
+      description: "Built reusable React interfaces and integrated frontend workflows with Express.js REST APIs and serverless notification services.",
+      achievements: [
+        "Developed 30+ reusable React and JavaScript components across three application areas for responsive desktop and mobile use.",
+        "Integrated 12+ Express.js REST API endpoints and standardised loading, validation, error and success states.",
+        "Automated four notification workflows with AWS Lambda and SendGrid, connecting user interactions to reliable email delivery."
+      ],
+      technologies: ["React", "JavaScript", "TypeScript", "Express.js", "REST APIs", "AWS Lambda", "SendGrid"],
+      icon: "💻"
+    },
+    {
+      title: "Web Developer (Freelance)",
+      company: "ItSpot Tallaght Computer Repairs",
       period: "Mar 2024 – Sep 2024",
       location: "Tallaght, Dublin, Ireland",
       type: "Freelance",
-      description: "Built the business's responsive marketing website on Webflow CMS and produced PC build and repair video content.",
+      description: "Designed and launched a responsive five-page Webflow CMS website for business services and updates.",
       achievements: [
-        "Built and launched the business's responsive Webflow CMS website, set up so staff publish their own updates.",
-        "Wrote editor documentation and trained staff to maintain the site.",
-        "Scripted, recorded and edited PC build and repair walkthrough videos."
+        "Built a mobile-friendly Webflow CMS site with staff-editable content sections.",
+        "Trained three staff members and documented CMS publishing workflows, removing their dependency on developer support.",
+        "Structured the site around clear service information and easy-to-maintain reusable content patterns."
       ],
-      technologies: ["Webflow", "CMS Collections", "Responsive Design", "Technical Documentation", "Video Editing"],
+      technologies: ["Webflow", "CMS Collections", "Responsive Design", "Technical Documentation"],
       icon: "🌐"
     },
     {
@@ -44,25 +59,26 @@ const ExperienceSection = () => {
       period: "Jun 2024 – Sep 2024",
       location: "Remote",
       type: "Contract",
-      description: "Remote dispatch role coordinating daily operations and client communication for a small trucking fleet.",
+      description: "Coordinated daily operations and client communication for a small trucking fleet in a fast-paced remote role.",
       achievements: [
-        "Coordinated daily truck dispatch and kept clients informed in a fast-paced remote role."
+        "Coordinated daily truck dispatch and kept clients informed throughout active workloads.",
+        "Managed competing priorities and communicated schedule updates clearly to drivers and customers."
       ],
-      technologies: ["Remote Coordination", "Client Communication", "Prioritisation"],
+      technologies: ["Remote Coordination", "Client Communication", "Dispatch Operations", "Prioritisation"],
       icon: "🚚"
     },
     {
-      title: "Student Intern (On-Campus Internship)",
-      company: "Technological University Dublin · Tallaght, IE",
+      title: "Student Intern",
+      company: "Technological University Dublin",
       period: "Jun 2023 – Sep 2023",
       location: "Tallaght, Dublin, Ireland",
       type: "Internship",
-      description: "Supported faculty with reporting and documentation during a summer on-campus internship.",
+      description: "Supported faculty reporting and documentation through reusable templates and repeatable CSV export workflows.",
       achievements: [
-        "Created data-tracking templates and scripted CSV exports for faculty reporting.",
-        "Wrote technical documentation for faculty research projects."
+        "Standardised faculty reporting with four reusable data-tracking templates.",
+        "Automated two CSV export workflows and documented the process for recurring reporting use."
       ],
-      technologies: ["Reporting", "CSV Export", "Documentation"],
+      technologies: ["Reporting", "CSV Export", "Data Tracking", "Documentation"],
       icon: "🎓"
     }
   ];
