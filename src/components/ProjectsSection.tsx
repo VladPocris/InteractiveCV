@@ -8,7 +8,7 @@ const ProjectsSection = () => {
 
   type Project = {
     title: string;
-    relationship: "DOT Client" | "Independent Project" | "University Project";
+    relationship: "DOT Client" | "Compire Client" | "Independent Project" | "University Project";
     subtitle: string;
     description: string;
     featured?: boolean;
@@ -101,6 +101,23 @@ const ProjectsSection = () => {
       live: "https://monmanor.md",
       icon: "🏡",
       color: "from-yellow-500 to-orange-500"
+    },
+    {
+      title: "Odys Global — Premium Domain Marketplace",
+      relationship: "Compire Client",
+      subtitle: "Client project via Compire · Nov 2025 – Apr 2026",
+      description: "Premium aged-domain marketplace built with reusable React and JavaScript components, connected to REST API catalogue data and designed for responsive desktop and mobile browsing.",
+      keyFeatures: [
+        "Developed reusable React.js marketplace components for searchable listings and domain-detail views",
+        "Integrated catalogue and domain-detail REST API data into interactive browsing interfaces",
+        "Standardised listing presentation, asynchronous data rendering and navigation across screen sizes",
+        "Reduced duplicated logic by separating data-fetching concerns from reusable listing components"
+      ],
+      technologies: ["React", "JavaScript", "REST APIs", "Responsive Design", "TypeScript"],
+      github: null,
+      live: "https://odys.global",
+      icon: "🌐",
+      color: "from-sky-500 to-blue-600"
     },
     {
       title: "CivPlayers Civ3 League",
